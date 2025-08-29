@@ -1,0 +1,65 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  color: #f8fafc;
+}
+
+.App-container {
+  display: flex;
+  min-height: 100vh;
+  padding-top: 70px;
+  padding-bottom: 100px; /* Audio player用のスペース */
+}
+
+.App-main {
+  flex: 1;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+  min-height: calc(100vh - 70px - 100px);
+  overflow-x: hidden;
+}
+
+.App-main.sidebar-open {
+  margin-left: 300px;
+}
+
+/* Lyrics Panel */
+.lyrics-panel {
+  width: 400px;
+  height: calc(100vh - 70px - 100px);
+  background: transparent;
+  position: relative;
+  z-index: 999;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .App-main.sidebar-open {
+    margin-left: 280px;
+  }
+  
+  .lyrics-panel {
+    width: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .App-main.sidebar-open {
+    margin-left: 0;
+  }
+  
+  .App-container {
+    flex-direction: column;
+  }
+  
+  .lyrics-panel {
+    width: 100%;
+    height: 300px;
+    order: 2;
+  }
+  
+  .App-main {
+    order: 1;
+    min-height: calc(100vh - 70px - 100px - 300px);
+  }
+}
