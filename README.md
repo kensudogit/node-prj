@@ -1,6 +1,38 @@
-# 🎤 KaraokePro - 精緻なカラオケシステム
+# KaraokePro — React / Node.js Full-Stack Platform
 
-精緻な実用性がある洗練された画面デザインのカラオケシステムです。React + Node.js + PostgreSQLを使用して構築され、Vercelでのデプロイに対応しています。
+> **Interactive Entertainment Platform** — 楽曲検索、プレイリスト、歌唱履歴、ルーム管理をReact / Node.js / PostgreSQLで構成したフルスタック・カラオケアプリケーションです。
+>
+> **Stack:** React · TypeScript · Node.js · Express · PostgreSQL · Zustand · Vitest · Jest
+
+## Architecture
+
+```text
+React / TypeScript UI
+        │
+        ▼
+ Node.js / Express API
+        │
+        ├── Users
+        ├── Songs
+        ├── Rooms
+        └── Playlists / History
+        │
+        ▼
+    PostgreSQL
+```
+
+## Engineering Focus
+
+- React / Node.jsによるフルスタック構成
+- TypeScriptとZustandによるフロントエンド状態管理
+- PostgreSQLを利用した業務データモデル
+- Vitest / Jestによるフロント・バック双方のテスト
+- Vercelを意識したデプロイ構成
+- Framer Motionを利用したインタラクティブUI
+
+## Portfolio Context
+
+This repository represents the **Node.js Full-Stack / Interactive UI** track of my portfolio. The generic repository name is historical; the implemented product is KaraokePro.
 
 ## ✨ 主な機能
 
@@ -343,5 +375,3 @@ chore: その他の変更
 ---
 
 **🎤 最高のカラオケ体験を、あなたの手元に！ 🎉**
-#   n o d e - p r j  
- 
